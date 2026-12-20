@@ -10,4 +10,4 @@ time_out = 10000
 browser = "chromium"
 
 #headless execution
-headless = False
+headless = True
