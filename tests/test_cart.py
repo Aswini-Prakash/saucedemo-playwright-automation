@@ -35,7 +35,7 @@ def test_TC_ATC_004_Verify_Product_In_Cart(page):
     productPage.click_on_add_to_cart()
     cartPage = CartPage(page)
     cartPage.click_on_cart_icon()
-    expect(cartPage.cartItemName).to_have_text("Sauce Labs Backpack")
+    expect(cartPage.cartItemName.first).to_have_text("Sauce Labs Backpack")
 def test_TC_ATC_005_Verify_Product_Price_In_Cart(page):
     loginPage = LoginPage(page)
     loginPage.open()
@@ -44,7 +44,7 @@ def test_TC_ATC_005_Verify_Product_Price_In_Cart(page):
     productPage.click_on_add_to_cart()
     cartPage = CartPage(page)
     cartPage.click_on_cart_icon()
-    expect(cartPage.cartItemPrice).to_have_text("$29.99")
+    expect(cartPage.cartItemPrice.first).to_have_text("$29.99")
 def test_TC_ATC_006_Remove_Product_From_Cart(page):
     loginPage = LoginPage(page)
     loginPage.open()
