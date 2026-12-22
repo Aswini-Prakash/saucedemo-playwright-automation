@@ -3,6 +3,14 @@ from pages.login_page import LoginPage
 from pages.product_page import ProductPage
 from pages.cart_page import CartPage
 from pages.checkout_page import CheckoutPage
+import allure
+
+@allure.epic("SauceDemo Automation")
+@allure.feature("Checkout")
+@allure.story("Checkout Information")
+@allure.title("TC_CHK_OUT_001 - Verify Checkout Information page")
+@allure.description(
+    "Verify that the Checkout Information page is displayed correctly.")
 
 def test_TC_CHK_OUT_001_Verify_CheckOutPage_Title(page):
     loginPage = LoginPage(page)
